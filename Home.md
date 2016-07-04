@@ -1,1 +1,1 @@
-Welcome to the 58bancai.com wiki!
+Welcome to the website of name card wiki!
